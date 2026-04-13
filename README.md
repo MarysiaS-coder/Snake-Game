@@ -9,4 +9,4 @@ Gra odwzorowuje klasyczne zasady:
 * zakończenie gry po spełnieniu warunków przegranej.
 
 # Wykorzystane narzędzia
-*C++
+* C++
